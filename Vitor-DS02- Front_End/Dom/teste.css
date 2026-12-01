@@ -1,0 +1,11 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    margin-top: 50px;
+}
+input,button,#resetar{
+    padding: 10px;
+}
+#mensagem{
+    font-size: 20px;
+}

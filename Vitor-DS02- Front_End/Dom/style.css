@@ -1,0 +1,13 @@
+#quadrado1, #quadrado2{
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+    margin: 10px;
+}
+#quadrado1{background-color: red;}
+#quadrado2{background-color: blue;}
+
+button{
+    cursor: pointer;
+    padding: 10px;
+}
